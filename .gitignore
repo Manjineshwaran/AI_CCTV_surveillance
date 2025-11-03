@@ -1,0 +1,58 @@
+# Python cache and build
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.build/
+.dist/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# IDE/editor
+.vscode/
+.idea/
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs and temp
+*.log
+*.tmp
+*.bak
+*.swp
+
+# Streamlit
+.streamlit/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Environment/config
+.env
+.env.*
+
+# Large model/data artifacts
+models/
+models/**
+**/*.safetensors
+**/.cache/
+**/.locks/
+
+# App runtime artifacts
+cctv_monitor.log
+cctv_monitor*/
+.event
+**/event
+
+# Media inputs/outputs (keep repo light)
+input/
+output/
+
+# Checkpoints
+checkpoints/
+runs/
